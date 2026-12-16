@@ -6,22 +6,22 @@ Ce fichier ne traite pas du droit du logement d'un pays (bail, dépôt de garant
 
 ## Préparer et cibler la recherche
 
-> - Crée tes profils sur les plateformes de logement bien avant de chercher, pour ne pas le faire sous pression. À confirmer. (source : préparation d'une recherche de logement à l'étranger, vérifié le 2026-12-14 ; origine : retour-experience)
-> - Vise les personnes qui partent longtemps (doctorants, chercheurs, expatriés) plutôt que les sous-locations d'été. Annonce d'emblée tes dates et ton souhait d'un bail unique pour tout le séjour. À confirmer. (source : stratégie déduite des offres observées lors d'une recherche de logement, vérifié le 2026-12-14 ; origine : retour-experience)
-> - Élargis la recherche aux villes voisines reliées par le train : le marché y est souvent plus large et moins cher. Ajoute l'abonnement de transport au loyer pour comparer. À confirmer. (source : déduction tirée d'une recherche de logement, vérifié le 2026-12-14 ; origine : retour-experience)
-> - Pour choisir un quartier ou une ville, vérifie les retours de nuit en transport en commun, pas seulement le trajet du matin : le service de nuit varie beaucoup d'une ville à l'autre. À confirmer. (source : relevés de planificateurs d'itinéraire, novembre 2026, vérifié le 2026-12-14 ; origine : retour-experience)
+> - Crée tes profils sur les plateformes de logement bien avant de chercher, pour ne pas le faire sous pression. (source : préparation d'une recherche de logement à l'étranger, vérifié le 2026-12-14 ; origine : retour-experience)
+> - Vise les personnes qui partent longtemps (doctorants, chercheurs, expatriés) plutôt que les sous-locations d'été. Annonce d'emblée tes dates et ton souhait d'un bail unique pour tout le séjour. (source : stratégie déduite des offres observées lors d'une recherche de logement, vérifié le 2026-12-14 ; origine : retour-experience)
+> - Élargis la recherche aux villes voisines reliées par le train : le marché y est souvent plus large et moins cher. Ajoute l'abonnement de transport au loyer pour comparer. (source : déduction tirée d'une recherche de logement, vérifié le 2026-12-14 ; origine : retour-experience)
+> - Pour choisir un quartier ou une ville, vérifie les retours de nuit en transport en commun, pas seulement le trajet du matin : le service de nuit varie beaucoup d'une ville à l'autre. (source : relevés de planificateurs d'itinéraire, novembre 2026, vérifié le 2026-12-14 ; origine : retour-experience)
 
 ## Lire l'offre avant de signer
 
-> - Vérifie ce que comprend le loyer d'un meublé : TVA, ménage de fin de séjour, linge, assurance. Les sites d'un même opérateur se contredisent parfois. Fais confirmer par écrit. À confirmer. (source : offres d'opérateurs de logement meublé relevées en novembre 2026, vérifié le 2026-12-14 ; origine : retour-experience)
-> - Lis comment se calcule le préavis. Certains opérateurs le comptent en mois civils entiers à partir de la fin du mois où tu le donnes, ce qui peut ajouter un mois de loyer. À confirmer. (source : FAQ d'opérateurs de coliving relevées en novembre 2026, vérifié le 2026-12-14 ; origine : retour-experience)
+> - Vérifie ce que comprend le loyer d'un meublé : TVA, ménage de fin de séjour, linge, assurance. Les sites d'un même opérateur se contredisent parfois. Fais confirmer par écrit. (source : offres d'opérateurs de logement meublé relevées en novembre 2026, vérifié le 2026-12-14 ; origine : retour-experience)
+> - Lis comment se calcule le préavis. Certains opérateurs le comptent en mois civils entiers à partir de la fin du mois où tu le donnes, ce qui peut ajouter un mois de loyer. (source : FAQ d'opérateurs de coliving relevées en novembre 2026, vérifié le 2026-12-14 ; origine : retour-experience)
 
 ## Location de courte durée pour un séjour long
 
 Exemple de règle de marché, sur une plateforme de location entre particuliers. Lis les conditions affichées sur l'annonce avant de réserver.
 
 - Pour une réservation de 28 nuits ou plus, Airbnb prélève le premier mois dès la confirmation, puis le reste par mensualités. (source : Airbnb, centre d'aide, "Quand vous payerez votre réservation", rubrique "Séjours de 28 nuits ou plus", https://www.airbnb.fr/help/article/92, vérifié le 2026-12-16 ; origine : public)
-- À partir de 28 nuits, l'hôte applique des conditions d'annulation "longue durée", fermes ou strictes. Avec les conditions fermes, le remboursement n'est intégral que si tu annules au moins 30 jours avant l'arrivée ; au-delà, tu paies les nuits passées plus 30 nuits. Une annulation après la date d'arrivée prévue n'est pas remboursée. (source : Airbnb, centre d'aide, "Conditions d'annulation de votre logement", rubrique "Conditions d'annulation longue durée pour les séjours au mois", https://www.airbnb.fr/help/article/475, vérifié le 2026-12-16 ; origine : public)
+- À partir de 28 nuits, l'hôte applique des conditions d'annulation "longue durée", fermes ou strictes. Avec les conditions fermes, le remboursement n'est intégral que si tu annules au moins 30 jours avant la date d'arrivée. Si tu annules plus tard, mais avant cette date, seules les taxes te sont remboursées et l'hôte garde 30 nuits. Si tu annules après la date d'arrivée prévue, tu n'es pas remboursé : l'hôte garde toutes les nuits réservées. (source : Airbnb, centre d'aide, "Conditions d'annulation de votre logement", rubrique "Conditions d'annulation longue durée pour les séjours au mois", https://www.airbnb.fr/help/article/475, vérifié le 2026-12-16 ; origine : public)
 
 ## Repérer une arnaque
 

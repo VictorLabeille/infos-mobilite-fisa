@@ -63,9 +63,9 @@ Hors de l'Union, l'itinérance dépend de ton forfait : lis ses conditions pour 
 
 ## Trajet aller et retour
 
-> - Compte les valises en soute dans le prix du trajet : supplément par vol en avion, limites en train ou en bus. Un colis peut remplacer une valise. À confirmer selon le transporteur. (source : relevés de tarifs de compagnies et de transporteurs, décembre 2026, vérifié le 2026-12-14 ; origine : retour-experience)
-> - Une correspondance manquée peut te faire arriver après la fermeture de la remise des clés. Vérifie les horaires d'accueil du logement avant de réserver le trajet. À confirmer. (source : préparation d'un trajet de mobilité, vérifié le 2026-12-14 ; origine : retour-experience)
-> - Les vols retour ouvriraient à la vente environ 330 jours avant la date du vol. À confirmer auprès de la compagnie. (source : déduction, décembre 2026, vérifié le 2026-12-14 ; origine : retour-experience)
+> - Compte les valises en soute dans le prix du trajet : supplément par vol en avion, limites en train ou en bus. Un colis peut remplacer une valise. (source : relevés de tarifs de compagnies et de transporteurs, décembre 2026, vérifié le 2026-12-14 ; origine : retour-experience)
+> - Une correspondance manquée peut te faire arriver après la fermeture de la remise des clés. Vérifie les horaires d'accueil du logement avant de réserver le trajet. (source : préparation d'un trajet de mobilité, vérifié le 2026-12-14 ; origine : retour-experience)
+> - L'ouverture des ventes d'un vol varie selon la compagnie, parfois près d'un an avant la date du vol. Vérifie-la sur le site de la compagnie avant de caler ton retour. (source : déduction, décembre 2026, vérifié le 2026-12-14 ; origine : retour-experience)
 
 ## Location de voiture
 
