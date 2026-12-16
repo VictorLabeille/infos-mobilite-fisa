@@ -20,7 +20,9 @@ Le dépôt est public et reste **générique**. Chaque ligne que tu écris parle
 | `socle/trouver-un-accueil.md` | trouver un accueil : par où chercher (partenaires du CESI, Erasmus Intern, bureau international, EURAXESS, candidature spontanée), quand commencer, premier mail (apprenti salarié, fenêtre de présence, stage non rémunéré et financé, confidentialité), relances, ce qu'il faut obtenir de l'accueil |
 | `socle/logement.md` | logement, méthode valable dans tout pays : profils et cibles, villes voisines, transports de nuit, meublé et préavis, location de courte durée au-delà de 28 nuits, signaux d'arnaque et conduite si l'on est victime ; le droit du logement d'un pays va dans sa page pays |
 | `socle/vie-pratique.md` | vie pratique : pièces d'identité, passeport (première demande, délais, justificatif de domicile), visa hors UE, séjour d'un citoyen UE au-delà de 3 mois, banque et paiement (deux cartes, autorisation systématique, change, monnaie électronique, loyer en devise), téléphone (itinérance et usage raisonnable), trajet, location de voiture |
-| `pays/` | une page par pays ; `pays/_modele.md` donne les rubriques d'une nouvelle page |
+| `pays/` | une page par pays, au niveau du pays (ni ville ni établissement nommés) ; pays absent : copie `pays/_modele.md` et remplis-le |
+| `pays/_modele.md` | rubriques fixes d'une page pays, avec pour chacune quoi chercher, où, et le renvoi au tronc commun |
+| `pays/suede.md` | Suède : uppehållsrätt, personnummer et samordningsnummer, BankID, statut du stagiaire, CEAM et assurance Kammarkollegiet, barème Erasmus+, privatuthyrningslag et jordabalk (bail, préavis, loyer, sous-location, dépôt), plateformes, arnaques et utsatta områden, compte de base, Swish, SIM prépayée, tarif étudiant, location de voiture |
 | `scripts/check_public.py` | contrôle avant publication (`--help` pour l'usage) |
 | `tests/` | tests du contrôle ; `tests/fixtures/` contient de fausses données personnelles, exclues du contrôle |
 
