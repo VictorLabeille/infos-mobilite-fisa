@@ -1,6 +1,6 @@
 """Tests de scripts/check_public.py, lancé comme en CI sur des arbres de fixtures.
 
-Chaque test correspond à une ligne de « Testing Decisions » de la spec.
+Chaque test correspond à une ligne de « Testing Decisions » de la spec (issue #1).
 La liste privée est factice et créée dans un dossier temporaire : jamais commitée.
 """
 import os
