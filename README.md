@@ -2,11 +2,13 @@
 
 Infos administratives et pratiques pour préparer sa mobilité internationale d'apprenti FISA au CESI, à lire avec son agent IA.
 
-Le dépôt rassemble les règles et les démarches de la mobilité : cadre, convention, contrat d'apprentissage, protection sociale, assurances, financement, logement, vie pratique et pages pays. Chaque fait indique sa source, la date à laquelle il a été vérifié et son origine (texte public, loi, document interne du CESI, pratique constatée au campus, retour d'expérience). Le dépôt donne des règles et une méthode. La décision reste la tienne, et le référent mobilité reste ton interlocuteur.
+Le dépôt rassemble les règles et les démarches de la mobilité : rétroplanning, cadre MI/IR, recherche d'un accueil, contrat d'apprentissage, convention et fiches, protection sociale, assurances, financement, logement, vie pratique, et des pages pays. Chaque fait indique sa source, la date à laquelle il a été vérifié et son origine (texte public, loi, document interne du CESI, pratique constatée au campus, retour d'expérience).
 
-Le contenu arrive ticket par ticket. Pour l'instant, le dépôt contient son squelette et son contrôle.
+Il sert aux apprentis FISA qui préparent leur mobilité internationale ou leur initiation à la recherche, surtout ceux qui n'ont pas encore commencé. Le dépôt signale les règles propres à un campus ou à une promo. Le reste vaut pour les autres campus et les promos suivantes, à la date de vérification près. Le dépôt donne des règles et une méthode. La décision reste la tienne, et le référent mobilité reste ton interlocuteur.
 
-## L'ouvrir avec Claude Code
+Pour commencer sans agent, lis [`socle/retroplanning.md`](socle/retroplanning.md).
+
+## Avec Claude Code
 
 ```sh
 git clone https://github.com/VictorLabeille/infos-mobilite-fisa.git
@@ -14,22 +16,27 @@ cd infos-mobilite-fisa
 claude
 ```
 
-Depuis la version 2.1.277, Claude Code lit `AGENTS.md` tout seul à l'ouverture. Pose ta question directement.
+Claude Code lit `AGENTS.md` tout seul à l'ouverture (version 2.1.277 ou plus récente), sans autre réglage. Pose ta question directement, par exemple :
 
-## L'ouvrir avec Hermes
+> Je suis en A4 FISA, je n'ai rien commencé et je veux partir en Espagne. Par où je commence ? Cite tes sources.
 
-Clone le dépôt comme ci-dessus et lance Hermes depuis le dossier `infos-mobilite-fisa`. Un skill à installer dans Hermes, pour interroger le guide depuis n'importe quelle conversation, arrivera plus tard.
+## Avec Hermes
+
+Installe le skill :
+
+```sh
+hermes skills install VictorLabeille/infos-mobilite-fisa/skills/infos-mobilite-fisa
+```
+
+Ensuite, depuis n'importe quelle conversation, pose ta question, par exemple :
+
+> Quelles démarches dois-je faire auprès de la CPAM avant ma mise en veille ?
+
+Hermes clone le dépôt dans le dossier que tu choisis, ou le met à jour s'il est déjà cloné, puis répond en citant les fichiers du dépôt.
 
 ## Contribuer
 
-Une correction passe par une pull request. Avant de l'ouvrir, lance le contrôle :
-
-```sh
-python -m unittest discover -s tests
-python scripts/check_public.py .
-```
-
-Le contrôle refuse toute donnée personnelle (adresse mail, téléphone, IBAN, personnummer) et tout fait sans source datée. La CI le relance sur chaque pull request.
+Une correction ou une nouvelle page pays passe par une pull request vers `main`, avec une source datée pour chaque fait et le contrôle local au vert. Le détail est dans [`CONTRIBUTING.md`](CONTRIBUTING.md).
 
 ## Avertissement
 
