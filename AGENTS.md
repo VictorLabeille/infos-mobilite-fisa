@@ -12,6 +12,7 @@ Le dépôt est public et reste **générique**. Chaque ligne que tu écris parle
 | --- | --- |
 | `socle/` | tronc commun, indépendant du pays ; un fichier par sujet |
 | `socle/cadre-mi-ir.md` | cadre MI/IR : semaines exigées, fenêtre de la promo, séjour plus long, fractionnement et bourses, exigences de l'IR, accueils recevables, pièces à rendre, versions qui font foi |
+| `socle/financement.md` | financement : salaire selon veille ou mise à disposition, bourse Erasmus+ via le CESI (conditions, barème par groupe de pays, forfaits voyage et inclusion, comités, dépôt, versements), OPCO, aides régionales, cumul, prêt étudiant, prime d'activité et impôts, budget prévisionnel |
 | `pays/` | une page par pays ; `pays/_modele.md` donne les rubriques d'une nouvelle page |
 | `scripts/check_public.py` | contrôle avant publication (`--help` pour l'usage) |
 | `tests/` | tests du contrôle ; `tests/fixtures/` contient de fausses données personnelles, exclues du contrôle |
