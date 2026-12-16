@@ -1,7 +1,7 @@
 # <Pays>
 
 <!--
-Modèle de page pays. Pour un pays absent : copie ce fichier sous `pays/<pays>.md` (nom en minuscules, sans accent), remplace chaque consigne en italique par des faits sourcés, puis supprime ce commentaire.
+Modèle de page pays. Pour un pays absent : copie ce fichier sous `pays/<pays>.md` (nom en minuscules, sans accent), remplace `<Pays>` par le nom du pays, remplace chaque consigne en italique par des faits sourcés (la ligne en italique qui présente le tableau des sources officielles se supprime une fois le tableau rempli), supprime ce commentaire, puis ajoute la page à la carte d'`AGENTS.md`.
 
 Règles de la page :
 - Elle reste au niveau du pays : aucune ville, région, université, aucun laboratoire ni employeur nommés, aucune date ou durée de séjour présentée comme celle de quelqu'un. Une règle qui dépend d'une ville s'écrit « selon la commune (ou la région), vérifie auprès de… ».
@@ -15,11 +15,11 @@ Règles de la page :
 
 Ce qui change, dans ce pays, par rapport au tronc commun de `socle/`. Chaque fait dit d'où il vient et quand il a été lu.
 
-Ce fichier ne répète pas le tronc commun : le cadre MI/IR, la convention, le contrat d'apprentissage et la protection sociale française sont dans `socle/`. Les marques citées ici illustrent une règle de marché. Elles ne sont ni recommandées ni comparées.
+Ce fichier ne répète pas le tronc commun : le cadre de la mobilité internationale et de l'initiation à la recherche (MI/IR), la convention, le contrat d'apprentissage et la protection sociale française sont dans `socle/`. Les marques citées ici illustrent une règle de marché. Elles ne sont ni recommandées ni comparées.
 
 ## Entrée et séjour
 
-_Le pays est-il dans l'Union européenne, l'EEE ou Schengen ? Pour un citoyen de l'Union : pièce exigée, déclaration ou enregistrement au-delà de 3 mois, autorité compétente, numéro d'identification local (qui l'obtient, à partir de quelle durée, comment, à quoi il sert : banque, bail, téléphone, identité numérique). Hors Union : visa ou titre de séjour selon le motif (stage, recherche, études), délais et pièces. Sources : service de l'immigration et administration fiscale ou registre de la population du pays ; Your Europe pour le cadre européen. Renvoi : `socle/vie-pratique.md`, « Citoyen européen dans un autre pays de l'Union » et « Visa et titre de séjour hors de l'Union européenne »._
+_Le pays est-il dans l'Union européenne, l'Espace économique européen (EEE) ou Schengen ? Pour un citoyen de l'Union : pièce exigée, déclaration ou enregistrement au-delà de 3 mois, autorité compétente, numéro d'identification local (qui l'obtient, à partir de quelle durée, comment, à quoi il sert : banque, bail, téléphone, identité numérique). Hors Union : visa ou titre de séjour selon le motif (stage, recherche, études), délais et pièces. Sources : service de l'immigration et administration fiscale ou registre de la population du pays ; Your Europe pour le cadre européen. Renvoi : `socle/vie-pratique.md`, « Citoyen européen dans un autre pays de l'Union » et « Visa et titre de séjour hors de l'Union européenne »._
 
 ## Droit du travail du stagiaire sur place
 
@@ -27,7 +27,7 @@ _Statut du stagiaire selon l'accueil (invité d'une université ou d'un établis
 
 ## Protection sociale et assurances propres au pays
 
-_Soins avec la CEAM dans ce pays (reste à charge, accès au système public, prestataires conventionnés) ; régime local si l'apprenti y devient salarié ; assurances que l'accueil peut fournir (une assurance des visiteurs, par exemple) ; assurance habitation accessible sans numéro local. Sources : portail santé officiel, caisse d'assurance maladie du pays, site de l'assureur. Renvoi : `socle/protection-sociale.md` et `socle/assurances.md`._
+_Soins avec la carte européenne d'assurance maladie (CEAM) dans ce pays (reste à charge, accès au système public, prestataires conventionnés) ; régime local si l'apprenti y devient salarié ; assurances que l'accueil peut fournir (une assurance des visiteurs, par exemple) ; assurance habitation accessible sans numéro local. Sources : portail santé officiel, caisse d'assurance maladie du pays, site de l'assureur. Renvoi : `socle/protection-sociale.md` et `socle/assurances.md`._
 
 ## Financement
 
@@ -47,7 +47,7 @@ _Itinérance (règle européenne ou forfait hors Union) ; carte SIM locale : enr
 
 ## Vie quotidienne
 
-_Usages utiles au quotidien et au travail (codes vestimentaires, achats d'occasion, saisons). Ces faits viennent souvent d'un retour d'expérience : encadré, et « à confirmer » avec la personne ou l'organisme qui confirme quand le fait peut être faux._
+_Usages utiles au quotidien et au travail (codes vestimentaires, achats d'occasion, saisons). Ces faits viennent souvent d'un retour d'expérience : encadré (`> - …`), et « à confirmer » avec l'interlocuteur qui confirme sur toute déduction non confirmée._
 
 ## Sources officielles du pays
 
