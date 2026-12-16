@@ -45,6 +45,7 @@ Entre deux périodes à l'étranger, ton contrat s'exécute comme d'habitude. Ch
 
 - Les congés payés s'acquièrent à raison de 2,5 jours ouvrables par mois de travail effectif. (source : service-public.gouv.fr, "Congés payés du salarié dans le secteur privé", F2258, https://www.service-public.gouv.fr/particuliers/vosdroits/F2258, vérifié le 2026-12-16 ; origine : public)
 - L'article L. 3141-5 liste les absences assimilées à du travail effectif pour calculer les congés. La mise en veille et le congé sans solde n'y figurent pas. Ces périodes ne t'ouvrent pas de congés payés, sauf accord plus favorable. Les congés payés que tu prends entre deux périodes comptent, eux, comme du travail effectif. Tiens-en compte si tu comptes sur des congés pour couvrir un intervalle. (source : Code du travail, article L. 3141-5, version du 24/12/2025, https://code.travail.gouv.fr/code-du-travail/l3141-5, vérifié le 2026-12-16 ; origine : loi)
+- La FAQ mobilité d'un CFA le dit en toutes lettres. En mise en veille, l'apprenti reste dans l'effectif de l'entreprise mais n'acquiert pas de congés payés. En mise à disposition, il continue d'en acquérir et garde sa rémunération. (source : CFA numiA, fiche pratique "FAQ mobilité internationale", mise à jour du 06/11/2025, https://www.cfa-numia.fr/app/uploads/2026/01/fiche-faq-mobilite-internationale-251106.pdf, vérifié le 2026-12-16 ; origine : public)
 
 ## Aide à l'embauche : un argument face à l'employeur
 
