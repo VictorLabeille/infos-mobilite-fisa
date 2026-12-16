@@ -20,7 +20,7 @@ Un apprenti FISA (formation d'ingénieur sous statut apprenti) du CESI pose une 
 ## Procedure
 1. Trouve le clone local du dépôt : demande à l'utilisateur s'il en a un, et où.
 2. Pas de clone : demande à l'utilisateur dans quel dossier le créer, puis, avec `terminal` : `git clone https://github.com/VictorLabeille/infos-mobilite-fisa.git "<dossier>"`. Un clone existe : `git -C "<dossier>" pull --ff-only`. Garde les guillemets : le chemin peut contenir des espaces.
-3. Lis `<dossier>/AGENTS.md` en entier avec `read_file`.
+3. Lis en entier, avec `read_file`, le fichier `AGENTS.md` à la racine du clone.
 4. Applique sa procédure « Répondre à une question » : `read_file` pour les fichiers de la carte, `search_files` pour retrouver un terme dans `socle/` et `pays/`, `web_extract` pour relire la source d'un fait d'origine `public` ou `loi` vérifié il y a plus d'un an. Pour une correction ou un ajout, applique sa procédure « Contribuer : ajouter ou corriger un fait », règle d'or comprise ; pour un fait ancien, sa procédure « Rafraîchir un fait ancien ».
 
 Fin : la réponse suit la procédure de `AGENTS.md` jusqu'à son critère de fin.
