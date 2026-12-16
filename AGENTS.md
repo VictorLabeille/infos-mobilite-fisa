@@ -62,10 +62,10 @@ Quand le dépôt ne suffit pas, ou qu'un fait est « à confirmer », renvoie ve
 - page pays et ses sources officielles : séjour, logement, banque dans le pays.
 
 ## Répondre à une question
-1. Choisis ton point de départ. Un apprenti qui commence, ou qui demande par où commencer : `socle/retroplanning.md`. Sinon : le fichier du sujet dans la carte. La question touche un pays : `pays/<pays>.md` en plus.
-2. Lis la rubrique en entier, puis chaque renvoi « Détail : » qui touche la question.
+1. Choisis tes fichiers : chaque fichier de la carte dont la question touche le sujet, car une question en touche souvent plusieurs (CPAM et assurances : `socle/protection-sociale.md` et `socle/assurances.md`). Ajoute `socle/retroplanning.md` pour un apprenti qui commence ou qui demande par où commencer, et pour toute question de calendrier (« quand », « à quel moment », « avant quelle date »), même d'un apprenti déjà lancé. La question touche un pays : `pays/<pays>.md` en plus.
+2. Dans chaque fichier choisi, lis la rubrique en entier, puis chaque renvoi « Détail : » qui touche la question.
 3. Pays absent de `pays/` : dis-le, réponds avec le tronc commun, et propose de créer la page depuis `pays/_modele.md` (rubrique « Contribuer : ajouter ou corriger un fait »).
-4. Regarde la date `vérifié le` de chaque fait que tu vas donner. Plus d'un an avant aujourd'hui :
+4. Juge la fraîcheur de chaque fait que tu vas donner. Il est ancien si sa date `vérifié le` remonte à plus d'un an. Un fait `cesi-interne` l'est aussi si le document cité date de plus d'un an ou d'une année scolaire passée (l'année scolaire court de septembre à août). Pour un fait ancien :
    - `public` ou `loi` : relis la page ou le texte avant de donner le fait. La source dit autre chose : donne la version actuelle, signale l'écart et propose une PR (rubrique « Rafraîchir un fait ancien ») ;
    - `cesi-interne` et `pratique-campus` : dis que le fait est ancien et renvoie vers le référent mobilité ou la dernière version sur Moodle ;
    - `retour-experience` : dis que le témoignage est ancien et renvoie vers l'interlocuteur du sujet (rubrique « Interlocuteurs »).
@@ -92,7 +92,7 @@ Fin, diff seul : le diff est affiché dans ta réponse, aucun fichier n'est modi
 Fin : la PR est ouverte, sa CI est verte (ou attend l'approbation du mainteneur, et la personne le sait), son URL est donnée à la personne, et le diff ne contient que des règles, démarches et méthodes sourcées.
 
 ## Rafraîchir un fait ancien
-1. Liste les dates, de la plus ancienne à la plus récente. Sous Linux, macOS ou Git Bash : `grep -rnoE "vérifié le [0-9]{4}-[0-9]{2}-[0-9]{2}" socle pays | sort -t' ' -k3`. Sans shell POSIX : cherche « vérifié le » dans `socle/` et `pays/` avec ton outil de recherche, puis trie les résultats par date. Garde les faits vérifiés il y a plus d'un an, et ceux qui dépendent d'une année scolaire passée (NP, kit Erasmus+, comités, fenêtre de la promo, « 2026-27 ») : le CESI les change chaque année.
+1. Liste les dates, de la plus ancienne à la plus récente. Sous Linux, macOS ou Git Bash : `grep -rnoE "vérifié le [0-9]{4}-[0-9]{2}-[0-9]{2}" socle pays | sort -t' ' -k3`. Sans shell POSIX : cherche « vérifié le » dans `socle/` et `pays/` avec ton outil de recherche, puis trie les résultats par date. Garde les faits anciens au sens de l'étape 4 de « Répondre à une question » (le document cité d'un fait `cesi-interne` se lit dans sa source, pas dans la date `vérifié le`), et ceux qui dépendent d'une année scolaire passée (NP, kit Erasmus+, comités, fenêtre de la promo, « 2026-27 ») : le CESI les change chaque année.
 2. Mets le dépôt à jour et crée une branche (étape 5 de « Contribuer : ajouter ou corriger un fait »).
 3. Pour chaque fait gardé, relis sa source. Même contenu : change seulement la date. Contenu changé : réécris le fait et sa date. Source disparue : cherche la source officielle qui la remplace, sinon marque le fait « à confirmer » et signale-le dans la PR. `cesi-interne` : demande à la personne la dernière version du document sur Moodle. `pratique-campus` : la confirmation vient du référent mobilité, par la personne.
 4. Livre par les étapes 7 et 8 de « Contribuer : ajouter ou corriger un fait ».
