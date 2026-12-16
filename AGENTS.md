@@ -11,6 +11,7 @@ Le dépôt est public et reste **générique**. Chaque ligne que tu écris parle
 | Chemin | Contenu |
 | --- | --- |
 | `socle/` | tronc commun, indépendant du pays ; un fichier par sujet |
+| `socle/retroplanning.md` | point d'entrée d'un apprenti qui commence : calendrier de T-12 mois au retour (T = premier jour de la mobilité), étape par étape avec qui la fait, son délai et le fichier qui la détaille ; dates fixées par le CESI, ce qui bloque quoi, deux périodes séparées, si tu commences tard, délais propres au pays |
 | `socle/cadre-mi-ir.md` | cadre MI/IR : semaines exigées, fenêtre de la promo, séjour plus long, fractionnement et bourses, exigences de l'IR, accueils recevables, pièces à rendre, versions qui font foi |
 | `socle/financement.md` | financement : salaire selon veille ou mise à disposition, bourse Erasmus+ via le CESI (conditions, barème par groupe de pays, forfaits voyage et inclusion, comités, dépôt, versements), OPCO, aides régionales, cumul, prêt étudiant, prime d'activité et impôts, budget prévisionnel |
 | `socle/contrat-apprentissage.md` | contrat pendant la mobilité : mise en veille ou mise à disposition, effectifs, ancienneté et retour, plusieurs périodes, couvrir l'intervalle (congés payés, congés anticipés, moins de 21 ans, congé sans solde, autre accueil), absence injustifiée, congés et veille, aide à l'embauche |
