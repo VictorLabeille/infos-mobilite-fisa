@@ -1,0 +1,35 @@
+# AGENTS.md — infos-mobilite-fisa
+
+Guide public, en français, pour préparer la mobilité internationale d'un apprenti FISA du CESI. Tu y réponds aux questions d'un apprenti et tu y proposes des corrections.
+
+Les procédures complètes de réponse et de contribution arrivent avec le ticket 09 ; en attendant, applique ce fichier.
+
+## Règle d'or
+Le dépôt est public et reste **générique**. Chaque ligne que tu écris parle d'une règle, d'une démarche ou d'une méthode, jamais d'une personne. Désigne les gens par leur rôle : référent mobilité, ERP, juriste CESI, RH, tuteur, apprenti. Garde hors du dépôt tout ce qui identifie quelqu'un (la personne avec qui tu parles comprise) : nom, employeur, accueil, encadrant, ville, dates, montants, projets et choix personnels, coordonnées.
+
+## Carte
+| Chemin | Contenu |
+| --- | --- |
+| `socle/` | tronc commun, indépendant du pays ; un fichier par sujet |
+| `pays/` | une page par pays ; `pays/_modele.md` donne les rubriques d'une nouvelle page |
+| `scripts/check_public.py` | contrôle avant publication (`--help` pour l'usage) |
+| `tests/` | tests du contrôle ; `tests/fixtures/` contient de fausses données personnelles, exclues du contrôle |
+
+## Provenance
+Dans `socle/` et `pays/` (sauf `pays/_modele.md`), chaque élément de liste est un fait et se termine par sa provenance :
+
+```
+(source : <lien ou titre du document>, vérifié le AAAA-MM-JJ ; origine : public|loi|cesi-interne|pratique-campus|retour-experience)
+```
+
+- `public` : site officiel d'un organisme ; `loi` : texte de loi ou de règlement.
+- `cesi-interne` : cite le titre, la date et "Moodle FISA". Résume avec tes mots ; le document reste sur Moodle.
+- `pratique-campus` : écris "constaté au campus de Pau en 2026-27, à confirmer auprès du référent mobilité".
+- `retour-experience` : place le fait dans un encadré (`> - …`) ; marque "à confirmer" toute déduction non confirmée.
+
+La date est celle où tu as lu la source toi-même.
+
+## Avant toute PR
+1. Lance `python -m unittest discover -s tests` puis `python scripts/check_public.py .` à la racine.
+2. Corrige chaque constat jusqu'à obtenir `0 constat(s)` et le code de sortie 0. La CI relance les deux sur la PR.
+3. Ouvre la PR vers `main` ; le mainteneur relit et fusionne.

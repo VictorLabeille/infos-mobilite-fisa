@@ -1,0 +1,2 @@
+- Date impossible. (source : https://example.org, vérifié le 2026-13-45 ; origine : public)
+- Date future. (source : https://example.org, vérifié le 2999-01-01 ; origine : public)
