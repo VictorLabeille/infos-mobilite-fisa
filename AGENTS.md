@@ -2,7 +2,7 @@
 
 Guide public, en français, pour préparer la mobilité internationale d'un apprenti FISA du CESI. Tu y réponds aux questions d'un apprenti et tu y proposes des corrections.
 
-Les procédures complètes de réponse et de contribution arrivent avec le ticket 09 ; en attendant, applique ce fichier.
+Les procédures complètes de réponse et de contribution arrivent avec le ticket 09 ; en attendant, applique ce fichier. Quand tu réponds, cite pour chaque fait le fichier du dépôt d'où il vient et sa provenance (source, date de vérification, origine).
 
 ## Règle d'or
 Le dépôt est public et reste **générique**. Chaque ligne que tu écris parle d'une règle, d'une démarche ou d'une méthode, jamais d'une personne. Désigne les gens par leur rôle : référent mobilité, ERP, juriste CESI, RH, tuteur, apprenti. Garde hors du dépôt tout ce qui identifie quelqu'un (la personne avec qui tu parles comprise) : nom, employeur, accueil, encadrant, ville, dates, montants, projets et choix personnels, coordonnées.
