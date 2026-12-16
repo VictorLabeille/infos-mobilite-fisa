@@ -52,6 +52,7 @@ Ce que le diplôme exige à l'étranger, quand le faire, pour combien de temps, 
 ## Pièces à rendre
 
 - Le Vademecum MI se signe sur l'honneur et se rend avec : une pièce d'identité valide, une attestation de responsabilité civile, une assistance rapatriement joignable 24 h/24, une copie d'écran de l'inscription sur Ariane, et le formulaire de déclaration de mobilité pour toute mobilité en Europe, même sans bourse. (source : Vademecum mobilité internationale, novembre 2025 V01, Moodle FISA, vérifié le 2026-12-14 ; origine : cesi-interne)
+- Pour une mobilité en Europe, le formulaire de déclaration de mobilité qu'exige le Vademecum est la page « Déclaration de mobilité Erasmus+ stage 2026/2027 » du Kit Erasmus+ stage du CESI : tu y coches « Je déclare ma mobilité pour bénéficier du statut Erasmus+ », avec ou sans demande de bourse, et elle part au CESI avec le kit. (source : Vademecum mobilité internationale, novembre 2025 V01, et Kit Erasmus+ stage CESI, septembre 2026, Moodle FISA, vérifié le 2026-12-14 ; origine : cesi-interne)
 - Une attestation de présence, annexée à la convention, conditionne la validation de la MI et le versement du solde de la bourse. (source : NP Mobilité internationale FISA/FISE, septembre 2026, Moodle FISA, vérifié le 2026-12-14 ; origine : cesi-interne)
 - La fiche d'évaluation remplie par l'accueil se remet au plus tard la semaine du retour. (source : NP Mobilité internationale FISA/FISE, septembre 2026, Moodle FISA, vérifié le 2026-12-14 ; origine : cesi-interne)
 
