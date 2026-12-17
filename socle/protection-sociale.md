@@ -58,7 +58,7 @@ Ce fichier ne répète pas ce que disent les autres. Mise en veille, mise à dis
 
 ### Plusieurs périodes de mise en veille
 
-> - Aucun document ne traite deux périodes de veille séparées. Par déduction, il faut deux séries de courriers à la CPAM (un avant et un après chaque période, soit quatre pour deux périodes) et deux déclarations DSN par l'employeur. À confirmer auprès de la CPAM, du service paie et du CFA. (source : déduction à partir du guide CESI « Démarches en terme de protection sociale si mise en veille », janvier 2025, vérifié le 2026-12-14 ; origine : retour-experience)
+> - Aucun document ne traite deux périodes de veille séparées. Par déduction, il faut deux séries de courriers à la CPAM (un avant chaque mise en veille et un avant chaque reprise, soit quatre pour deux périodes) et deux déclarations DSN par l'employeur. À confirmer auprès de la CPAM, du service paie et du CFA. (source : déduction à partir du guide CESI « Démarches en terme de protection sociale si mise en veille », janvier 2025, vérifié le 2026-12-14 ; origine : retour-experience)
 
 ## Entre deux veilles : le congé sans solde
 

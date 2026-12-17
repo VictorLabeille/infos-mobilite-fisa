@@ -28,8 +28,7 @@ Le fractionnement de la mobilité et ses effets sur les bourses Erasmus+ et rég
 - La programmation Erasmus+ 2026 du CESI finance les départs à partir du 1er septembre 2026, avec un retour au plus tard le 31 juillet 2028. (source : Affiche et kit Erasmus+ CESI, septembre 2026, Moodle FISA, vérifié le 2026-12-14 ; origine : cesi-interne)
 - Coche le statut Erasmus+ sans bourse en plus de ta demande de bourse. Il te donne accès au programme, à une bourse en cas de reliquat, aux services d'accueil, à EU Academy et à Europass. (source : Kit Erasmus+ stage CESI, septembre 2026, Moodle FISA, vérifié le 2026-12-14 ; origine : cesi-interne)
 - Les documents du CESI se contredisent sur deux points : la durée de la mobilité courte (30 jours dans le kit, 31 sur l'affiche) et le plafond de trois mois (stage seulement, ou études aussi). Signale-le au référent mobilité et fais-toi confirmer la règle qui vaut pour toi. (source : Kit et affiche Erasmus+ CESI, septembre 2026, Moodle FISA, vérifié le 2026-12-14 ; origine : cesi-interne)
-
-> - Une initiation à la recherche (IR) seule de 5 semaines est plus courte que les 2 mois consécutifs exigés par le kit CESI et que les 2 mois minimum d'un stage Erasmus+. Elle n'ouvre donc pas droit à la bourse. À confirmer auprès du référent mobilité. (source : Kit Erasmus+ stage CESI, septembre 2026, Moodle FISA, et Guide du programme Erasmus+ 2026, partie B, action clé 1, vérifié le 2026-12-16 ; origine : retour-experience)
+- Une initiation à la recherche (IR) seule de 5 semaines est plus courte que les 2 mois consécutifs exigés par le kit CESI : elle n'ouvre pas droit à la bourse Erasmus+ via le CESI. (source : Kit Erasmus+ stage CESI, septembre 2026, Moodle FISA, vérifié le 2026-12-14 ; origine : cesi-interne)
 
 ## Bourse Erasmus+ : barème mensuel par groupe de pays
 
