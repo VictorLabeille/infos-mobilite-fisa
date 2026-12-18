@@ -15,7 +15,7 @@ Commence par les partenaires du CESI. Avant d'écrire à un établissement, vér
 
 ## Quand commencer
 
-Le dossier entier part de l'accueil : les fiches de validation de sujet doivent être signées par lui avant toute autre étape (voir `socle/convention-fiches.md`, « Ordre de la procédure »). La demande de bourse Erasmus+ se dépose dès que le lieu de stage est confirmé, et de préférence avant février (voir `socle/financement.md`, « Bourse Erasmus+ via le CESI : calendrier et dépôt »). Cherche donc ton accueil avant tout le reste.
+Le dossier part de l'accueil : les fiches de validation de sujet doivent être signées par lui pour lancer la validation du sujet et la convention (voir `socle/convention-fiches.md`, « Ordre de la procédure »). La demande de bourse Erasmus+ se dépose dès que le lieu de stage est confirmé, et de préférence avant février (voir `socle/financement.md`, « Bourse Erasmus+ via le CESI : calendrier et dépôt »). Cherche donc ton accueil avant tout le reste.
 
 ## Écrire le premier mail
 
